@@ -1,0 +1,4 @@
+Coming Features: 
+Lot of tweaks
+New Search Engine (Bandcamp) : No account needed
+Extended version of Legacy : Over-all improvements (UI & Logics) this version is a .dll file and It won't be on public consider it as a personal use + A DeadScreen coming on Dec 25)
